@@ -15,6 +15,11 @@ const DATI = {
     { "nome": "Quanti quadrati vedi", "file": "Quanti quadrati vedi.html" },
     { "nome": "Simil salvaschermo", "file": "Simil salvaschermo.html" }
   ],
+  "Gadget Cellulare": [
+    { "nome": "Digit54_Lente_V1.1", "file": "Digit54_Lente_V1.1.html" },
+    { "nome": "Digit54_Motion_Rec_V.1.1", "file": "Digit54_Motion_Rec_V.1.1.html" },
+    { "nome": "QR_Toolbox", "file": "QR_Toolbox.html" }
+  ],
   "Giochi": [
     { "nome": "Tombola", "file": "Tombola.html" }
   ],
