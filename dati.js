@@ -28,8 +28,7 @@ const DATI = {
   "Prova": [
   ],
   "Scienze": [
-    { "nome": "chimica & Tavola periodica degli elementi v. 2.0", "file": "chimica & Tavola periodica degli elementi v. 2.0.html" },
-    { "nome": "Digit54_Motion_Rec_V.1.0", "file": "Digit54_Motion_Rec_V.1.0.html" }
+    { "nome": "chimica & Tavola periodica degli elementi v. 2.0", "file": "chimica & Tavola periodica degli elementi v. 2.0.html" }
   ],
   "Sport": [
     { "nome": "Coppa_del_Mondo_Sci_2026-27", "file": "Coppa_del_Mondo_Sci_2026-27.html" }
@@ -43,10 +42,8 @@ const DATI = {
   "Utility": [
     { "nome": "Calcola proporzioni", "file": "Calcola proporzioni.html" },
     { "nome": "Crea Gif Move V1.5", "file": "Crea Gif Move V1.5.html" },
-    { "nome": "Digit54_Lente_V1.1", "file": "Digit54_Lente_V1.1.html" },
     { "nome": "Il censimento online passo dopo passo", "file": "Il censimento online passo dopo passo.html" },
     { "nome": "Multi-Screenshot", "file": "Multi-Screenshot.html" },
-    { "nome": "QR_Toolbox", "file": "QR_Toolbox.html" },
     { "nome": "Suite Percentuali", "file": "Suite Percentuali.html" },
     { "nome": "Trova File Doppi v. 2.9", "file": "Trova File Doppi v. 2.9.html" }
   ]
