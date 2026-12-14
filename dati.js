@@ -28,7 +28,8 @@ const DATI = {
   "Prova": [
   ],
   "Scienze": [
-    { "nome": "chimica & Tavola periodica degli elementi v. 2.0", "file": "chimica & Tavola periodica degli elementi v. 2.0.html" }
+    { "nome": "chimica & Tavola periodica degli elementi v. 2.0", "file": "chimica & Tavola periodica degli elementi v. 2.0.html" },
+    { "nome": "Digit54_Motion_Rec_V.1.0", "file": "Digit54_Motion_Rec_V.1.0.html" }
   ],
   "Sport": [
     { "nome": "Coppa_del_Mondo_Sci_2026-27", "file": "Coppa_del_Mondo_Sci_2026-27.html" }
